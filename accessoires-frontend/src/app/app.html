@@ -1,0 +1,9 @@
+<h1>Accessoires Téléphoniques</h1>
+
+<ul>
+  <li *ngFor="let article of articles">
+    {{ article.name }} - {{ article.price }}€
+    <span *ngIf="article.in_stock">✔ Disponible</span>
+    <span *ngIf="!article.in_stock">❌ Rupture</span>
+  </li>
+</ul>
